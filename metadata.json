@@ -1,0 +1,6 @@
+{
+  "name": "Teacher Leave Manager",
+  "description": "A modern offline-first app specifically designed for Sri Lankan school teachers to manage personal leave records efficiently.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
